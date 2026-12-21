@@ -12,7 +12,6 @@ void setup() {
   SerialBT.begin("ESP32_Car"); // Bluetooth name
   Serial.println("Bluetooth Ready. Connect to 'ESP32_Car'");
 
-  // connect ENA & ENB to 5V of ESP 32 board to move the car in maximum speed and to lower the speed connect it to 3.3V //
 
   // Set motor control pins
   pinMode(IN1, OUTPUT);
